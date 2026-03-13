@@ -1,0 +1,38 @@
+### Entorno virtual
+.venv/
+venv/
+env/
+
+### Python general
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+
+### Notebooks
+.ipynb_checkpoints/
+
+### Modelos y pesos grandes
+*.pt
+*.onnx
+*.engine
+*.plan
+
+### Salidas de entrenamiento / inferencia
+runs/
+outputs/
+*.log
+
+### Archivos del sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+### Datasets y datos de YOLO (no versionar)
+Knight/
+CaballosTxt/
+images/
+labels/
+

@@ -1,0 +1,7 @@
+path: /content/gdrive/MyDrive/yolo_tarea
+
+train: Knight
+val: Knight
+
+names:
+  0: knight
